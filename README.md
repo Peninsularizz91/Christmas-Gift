@@ -1,5 +1,5 @@
 # Christmas-Gift
-** For my long time crush I hope she will like my present
+For my long time crush I hope she will like my present
 # Merry Christmas • 25 / 12 / 2026
 
 An interactive, mobile-first Christmas gift web experience featuring a 3D particle Christmas tree, touch-responsive particle physics, a 7-portrait Polaroid roulette reveal, and a custom lo-fi audio track.
